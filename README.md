@@ -82,17 +82,7 @@ Not a trained recommendation model — uses `difflib.SequenceMatcher` string sim
 **Frontend:** React (Vite)
 **Infra:** Docker, docker-compose, deployed on HuggingFace Spaces
 
----
 
-## Honest Limitations
-
-- Fake-review detection and recommendations are rule/heuristic-based, not learned models. Describing them as "ML-powered" would overstate it — they're transparent, debuggable heuristics, which has its own value, but it isn't classification/ranking in the ML sense.
-- Price forecasting operates on synthetically generated historical data anchored to one live price point, not real historical price records.
-- CV and sentiment modules use off-the-shelf pretrained models in zero-shot/inference mode — no fine-tuning was done on Flipkart-specific data.
-- Scraper selectors are tightly coupled to Flipkart's current DOM and will break when Flipkart changes its frontend; multiple fallback selectors are used to reduce (not eliminate) this fragility.
-- No automated tests currently cover the scraping or analysis pipelines.
-
----
 
 ## Project Structure
 
