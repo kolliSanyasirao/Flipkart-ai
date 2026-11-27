@@ -24,3 +24,6 @@ demo2.py
 
 # Exclude raw static data folder
 data/
+# Large installers and accidental root npm lockfile
+*.exe
+/package-lock.json
