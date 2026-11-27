@@ -117,12 +117,13 @@ export default function App() {
   const [comparisonLoading, setComparisonLoading] = useState(false);
   const [comparisonError, setComparisonError] = useState('');
 
-  const API_BASE =
+
+  const API_BASE = import.meta.env.VITE_API_BASE_URL || (
     window.location.hostname === 'localhost' ||
     window.location.hostname === '127.0.0.1'
       ? 'http://127.0.0.1:8000'
-      : '';
-
+      : ''
+         );
   // ==========================================
   // 3. MULTI-PLATFORM PRICE COMPARISON
   // ==========================================
